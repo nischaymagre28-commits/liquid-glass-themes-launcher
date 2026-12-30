@@ -3,7 +3,8 @@
 A lightweight, crash-shielded, transparent **Liquid Glass Android HOME Launcher** (~762 KB) with **9 pure-cutout icon themes** (zero opaque box backgrounds behind icons), **frosted blur Liquid Glass Clock with depth parallax**, **3D / 4D / 5D wallpaper depth effects**, **custom gallery & lock screen wallpaper support**, **6 smooth sliding transitions**, and adaptive performance tuning for **2GB, 4GB, 6GB, and 8GB+ RAM** devices.
 
 ## Download APK
-Download the latest signed universal APK (`LiquidGlassLauncher-v1.0.0-universal.apk`) directly from the **Releases** tab of this repository.
+- **Direct APK Download (762 KB, v1 + v2 + v3 Signed):** [Download `LiquidGlassLauncher-v1.0.0-universal.apk`](https://github.com/nischaymagre28-commits/liquid-glass-themes-launcher/raw/main/releases/LiquidGlassLauncher-v1.0.0-universal.apk)
+- **SHA-256:** `f7b1f8b399c3124478a1973d362d004aff8aa81ae7181a99906770f635e62b16`
 
 - **Package**: `com.liquidglass.launcher`
 - **APK Size**: ~762 KB
