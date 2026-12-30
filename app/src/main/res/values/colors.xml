@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="transparent">#00000000</color>
+    <color name="glass_surface">#26FFFFFF</color>
+    <color name="glass_surface_dark">#550E1622</color>
+    <color name="glass_border">#55FFFFFF</color>
+    <color name="accent_cyan">#FF5AE8FF</color>
+    <color name="accent_emerald">#FF2BD49B</color>
+</resources>

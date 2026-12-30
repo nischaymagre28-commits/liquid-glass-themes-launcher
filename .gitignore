@@ -1,0 +1,8 @@
+build/
+*.jks
+*.keystore
+*.idsig
+*.apk
+local.properties
+.gradle/
+.DS_Store
